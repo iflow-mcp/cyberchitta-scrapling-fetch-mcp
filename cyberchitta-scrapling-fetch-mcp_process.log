@@ -1,0 +1,7 @@
+[2026-01-15 13:37:04] [INFO] 开始处理项目 cyberchitta-scrapling-fetch-mcp
+[2026-01-15 13:37:04] [INFO] 项目类型: Python MCP服务端项目，使用FastMCP框架
+[2026-01-15 13:37:04] [INFO] 支持协议: stdio
+[2026-01-15 13:37:04] [INFO] 工具数量: 2个工具 (s_fetch_page, s_fetch_pattern)
+[2026-01-15 13:39:32] [INFO] 配置文件修改完成: name=iflow-mcp_cyberchitta_scrapling-fetch-mcp, scripts=iflow-mcp_cyberchitta_scrapling-fetch-mcp
+[2026-01-15 13:40:52] [INFO] 项目构建成功: dist/iflow_mcp_cyberchitta_scrapling_fetch_mcp-0.2.0-py3-none-any.whl
+[2026-01-15 13:42:58] [INFO] 本地测试通过: 发现2个工具 (s_fetch_page, s_fetch_pattern)

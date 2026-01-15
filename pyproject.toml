@@ -1,5 +1,5 @@
 [project]
-name = "scrapling-fetch-mcp"
+name = "iflow-mcp_cyberchitta_scrapling-fetch-mcp"
 version = "0.2.0"
 description = "Helps AI assistants access text content from bot-protected websites. MCP server that fetches HTML/markdown from sites with anti-automation measures using Scrapling."
 readme = "README.md"
@@ -31,7 +31,7 @@ dependencies = [
 "Bug Tracker" = "https://github.com/cyberchitta/scrapling-fetch-mcp/issues"
 
 [project.scripts]
-scrapling-fetch-mcp = "scrapling_fetch_mcp.mcp:run_server"
+iflow-mcp_cyberchitta_scrapling-fetch-mcp = "scrapling_fetch_mcp.mcp:run_server"
 
 [build-system]
 requires = ["hatchling"]
